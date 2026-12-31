@@ -7,6 +7,12 @@ Use the smallest complete specialist set. Agents advise and challenge; APIVR and
 - **Orchestrator** - selects tier, load order, specialists, and evidence path.
 - **Verifier** - checks that claims are supported and release gates are honestly classified.
 
+## Assign questions before opening another session
+
+Name the question, owner and expected proof for each active responsibility. Combine compatible questions only when expertise and required separation survive. Start with an existing validator, query or test for exact facts. Ask a specialist to judge ambiguity, a material conflict or missing expertise. Keep mandatory reviewers separate. If expertise is missing, hold the affected conclusion.
+
+Compare intent and planned scope with the actual diff and dependencies before continuing after a change and again at handoff. Reassess architecture, security, privacy, data integrity and deployment impact. Expand review on uncertainty. If a copy edit reaches authentication, pause that change, route the security work at Forensic and reopen independent verification before proceeding. A file name cannot lower risk. Follow `00_start_here/LOAD_ORDER.md` and the worked example in `docs/COMMON_TASKS.md` when routes overlap.
+
 ## Build Or Feature Work
 
 Activate:

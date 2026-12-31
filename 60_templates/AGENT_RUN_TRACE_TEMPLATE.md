@@ -32,15 +32,17 @@ Use for Comprehensive, Forensic, production-impacting, multi-agent, MCP-enabled,
 
 ## Evidence
 
-| Claim | Source | State | Notes |
+| Role and question | Claim and diagnostic ID | State | Residual uncertainty |
 |---|---|---|---|
 |  |  | Verified / Likely / Suspected / Unknown / Not Run / Blocked |  |
 
 ## Commands / Checks
 
-| Command Or Check | Result | Evidence Location |
-|---|---|---|
-|  |  |  |
+Record each diagnostic once and link all supported questions. Count retries and failed calls. Use Unknown for unavailable counts.
+
+| Diagnostic ID | Command or check | Result and source | Actual tool calls | Actual model calls | Elapsed time and cost basis |
+|---|---|---|---|---|---|
+|  |  |  |  |  |  |
 
 ## Artifacts Produced
 

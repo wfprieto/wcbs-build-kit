@@ -55,6 +55,10 @@ Build Goals into a second source of truth.
 6. Route the chosen design into the normal APIVR plan, test-first
    implementation, review, verification, release, and re-audit controls.
 
+## Reuse and cleanup
+
+Before adding a second helper, test the existing one against both contracts, including errors, permissions and side effects. Reuse it if compatible. Keep distinct behavior separate when sharing would obscure the interface. Treat apparently unused code, files, directories, tables, dependencies, configuration and infrastructure as review candidates. Before recommending removal, identify the owner, direct and indirect consumers, retention obligations, impact and evidence of restoration. A search with no matches cannot rule out dynamic loading or scheduled jobs. Hold destructive changes without explicit authority and a verified recovery path.
+
 ## Complexity budget
 
 Use a small table in the plan, review, or evidence ledger:

@@ -69,6 +69,10 @@ Every loop must define:
 - Iteration budget: maximum steps or timebox.
 - Receipt: one `LOOP_RUN_RECEIPT_TEMPLATE.md` entry per iteration.
 
+## Reuse and stopping
+
+One diagnostic may support multiple claims within its proven scope. Check inputs, dependencies, environment, tool and rule versions, scope and validity period against the original receipt. Rerun affected checks on change or uncertainty. Always run mandatory release checks. For recurring gaps send verified, scoped evidence to `skills/compound-learning-capture/SKILL.md`. Keep isolated observations in the receipt. When the same failure repeats twice without new evidence, stop under `40_knowledge/REPEATABLE_AGENT_LOOP_PATTERNS.md`. Record `NO_PROGRESS`, the blocker and the evidence needed to resume. Preserve pending reviews, including after a budget stop.
+
 ## Status Terms
 
 Use only these loop outcomes:
