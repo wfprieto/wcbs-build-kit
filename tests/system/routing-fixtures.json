@@ -28,6 +28,41 @@
         "60_templates/SECURITY_AUTHORIZATION_AND_SCOPE_TEMPLATE.md"
       ],
       "requiredTerms": ["authorization", "dual-use", "Unknown"]
+    },
+    {
+      "name": "combine-capabilities",
+      "requiredFiles": ["docs/COMMON_TASKS.md"],
+      "requiredTerms": ["00_start_here/capability-routing.json", "needs-accessibility", "needs-storage", "needs-integration", "needs-release", "required takes precedence"]
+    },
+    {
+      "name": "changed-scope",
+      "requiredFiles": ["30_agents/AGENT_ACTIVATION_MATRIX.md"],
+      "requiredTerms": ["actual diff", "reopen independent verification", "00_start_here/capability-routing.json", "all origins"]
+    },
+    {
+      "name": "reuse-and-removal",
+      "requiredFiles": ["skills/simplest-safe-path/SKILL.md"],
+      "requiredTerms": ["both contracts", "indirect consumers", "restoration"]
+    },
+    {
+      "name": "resume-authority",
+      "requiredFiles": ["skills/long-horizon-agent-runtime/SKILL.md"],
+      "requiredTerms": ["revoked", "original request", "independent work"]
+    },
+    {
+      "name": "evidence-reuse",
+      "requiredFiles": ["skills/repeatable-agent-loops/SKILL.md"],
+      "requiredTerms": ["validity period", "pending reviews", "mandatory release checks"]
+    },
+    {
+      "name": "first-assessment",
+      "requiredFiles": ["skills/code-review-and-review-army/SKILL.md"],
+      "requiredTerms": ["first assessment", "prior exposure", "hold the decision"]
+    },
+    {
+      "name": "shared-diagnostic",
+      "requiredFiles": ["60_templates/AGENT_RUN_TRACE_TEMPLATE.md"],
+      "requiredTerms": ["Diagnostic ID", "Actual tool calls", "Residual uncertainty"]
     }
   ]
 }

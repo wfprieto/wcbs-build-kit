@@ -16,6 +16,8 @@ Use this skill during APIVR Phase 4 after implementation and before final verifi
 
 For installer, security, runtime-adapter, evaluator, or release changes, one reviewer independent of the implementer must review the exact base-to-head diff before a release claim. The pass must check false support claims, tests that cannot fail, missing Red evidence, unsafe residue handling, evaluator self-approval, pin drift, rollback gaps, duplicated authority, unnecessary complexity, and skipped verification. Material findings require repair and a re-review of the same scope; a fix attempt alone does not clear the finding.
 
+Give the reviewer the original requirements, frozen criteria, exact base-to-head changes and raw results first. Record the first assessment before reading the builder’s verdict. Disclose prior exposure. If the reviewer has seen that verdict, retain their observations as informed feedback and obtain a separate unexposed reviewer for the required first assessment or hold the decision.
+
 ## Specialist Passes
 
 Select only relevant reviewers:

@@ -49,6 +49,12 @@ The authoritative declaration is `rehydration_set` in `00_start_here/bootstrap-c
 4. If project-scoped state exists but the authoritative certificate is missing, treat the prior run as interrupted before `CERTIFY` and force complete re-initialization.
 5. Continue only after certificate validation and rehydration succeed. Otherwise return `BLOCKED` with the exact failure.
 
+### Check external changes after rehydration
+
+Keep the original request by reference, acceptance criteria, input revisions, grants and expiry, outstanding reviews, rollback and next action in the checkpoint. After rehydration compare them with current sources and permissions. Reload changed or uncertain inputs. Apply the reuse test in `skills/repeatable-agent-loops/SKILL.md` before relying on earlier checks. Load mandatory governance and only the relevant sections and evidence beyond it.
+
+Hold actions under a revoked, expired, ambiguous or insufficient grant and their dependents. Continue reversible independent work under a confirmed grant without asking again. Log the basis. For example, a revoked write grant can still leave a separately authorized read available. Never infer fresh authority from a checkpoint.
+
 ### Runtime Write Discipline
 
 - Append a record to `evidence-ledger.jsonl` after every material checkpoint, verification result, state transition, blocker, recovery action, or handoff decision.

@@ -1,5 +1,33 @@
 # Release Notes
 
+## 3.1.0
+
+This upgrade from v2.0.0 includes the unpublished 3.0.0 changes recorded below.
+
+### Before upgrading
+
+Read `LICENSE`. New owner material is all rights reserved. Package and plugin license fields use `UNLICENSED`.
+The v2.0.0 MIT grant and third-party terms remain intact.
+Keep the project-scoped installer as the default. No new runtime dependencies or mandatory prompts.
+
+### What changed since v2.0.0
+
+- Codex and Claude startup guidance loads the WCBS router. Claude avoids duplicate hook registration.
+- Project-local Codex installs include the SessionStart hook and renderer. The smoke test executes the installed renderer with bounded input and checks its payload.
+- Installation doctors check package-relative dependencies. An edited owned file blocks updates. Preserve it and reconcile ownership before retrying.
+- Evaluation changes pin the Claude comparison setup and separate marker, fixture and live evidence. Empty behavior fixtures fail.
+- The upstream review remains advisory. The archive check covers Windows extraction behavior.
+- For overlapping tasks, retain each capability origin and required check. See `docs/COMMON_TASKS.md`.
+- Check current grants and changed inputs on resume. Share diagnostic evidence only within its valid scope and retain independent first assessments.
+
+### Local verification and recovery
+
+Follow `GET_STARTED.md` to resolve the target and destination. Preserve a project backup and the installed receipt.
+For a compatible hash-tracked V1 install use `node scripts/install-adapter.mjs --target <runtime> --dest <project> --update`. Run doctor and smoke again.
+If checks fail, hold rollout. Preserve logs and restore a compatible verified backup with authorization. Confirm unrelated files are unchanged.
+Run `npm run release-check` on the clean commit and follow `RELEASE_PROCESS.md` for hosted and tag checks.
+No support level increases without the corresponding clean-session proof.
+
 ## 3.0.0 (unreleased)
 
 The current source reserves rights in owner material under `LICENSE`. Its
