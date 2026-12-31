@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.1.0 - Local release candidate (unreleased)
+
+- Consolidates the unreleased 3.0.0 line below. No separate 3.0.0 release.
+- Added a worked routing example in `docs/COMMON_TASKS.md` and seven static system fixtures for the example and its six supporting workflows.
+- Updated checkpoint, cleanup, review and diagnostic guidance.
+
 ## 3.0.0 - Rights Reservation (unreleased)
 
 - Scoped verification output and active guidance to documentation/contracts, fixture conformance, executable package checks, candidate markers, authenticated activation, and observed agent outcomes. Empty behavior-fixture sets now fail; runtime support states remain unchanged.
