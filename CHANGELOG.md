@@ -1,6 +1,6 @@
 # Changelog
 
-## 3.1.0 - Local release candidate (unreleased)
+## 3.1.0 - Task routing and independent verification
 
 - Consolidates the unreleased 3.0.0 line below. No separate 3.0.0 release.
 - Added a worked routing example in `docs/COMMON_TASKS.md` and seven static system fixtures for the example and its six supporting workflows.

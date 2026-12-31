@@ -1,6 +1,6 @@
 # Release Notes
 
-## 3.1.0 (unreleased)
+## 3.1.0
 
 This upgrade from v2.0.0 includes the unpublished 3.0.0 changes recorded below.
 
