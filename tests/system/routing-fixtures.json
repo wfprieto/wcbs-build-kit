@@ -37,7 +37,7 @@
     {
       "name": "changed-scope",
       "requiredFiles": ["30_agents/AGENT_ACTIVATION_MATRIX.md"],
-      "requiredTerms": ["actual diff", "reopen independent verification"]
+      "requiredTerms": ["actual diff", "reopen independent verification", "00_start_here/capability-routing.json", "all origins"]
     },
     {
       "name": "reuse-and-removal",
